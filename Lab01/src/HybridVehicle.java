@@ -1,5 +1,3 @@
-package c;
-
 public class HybridVehicle implements Gasoline, Electric {
     private double costPerGallon;
     private double costPerKWh;

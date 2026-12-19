@@ -5,8 +5,6 @@ it so that each time you answer a question, it instantly tells you if you were r
 
 ## Project Structure
 
-## Project Structure
-
 ```
 Lab07/
 ├── .devcontainer/
@@ -70,3 +68,12 @@ Open `http://localhost:8080/get-question`. In Codespaces, open the forwarded por
 
 ### Troubleshooting
 If the build looks stale, run `./mvnw clean install`.
+
+If you see `Permission denied` on `./mvnw`, run:
+```bash
+chmod +x mvnw
+```
+or run it without the executable bit:
+```bash
+sh mvnw test
+```

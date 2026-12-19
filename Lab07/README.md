@@ -32,7 +32,9 @@ Lab07/
 │   │       │   └── final.html
 │   │       └── application.properties
 │   └── test/java/com/example/demo/
-│       └── WebsiteApplicationTests.java
+│       ├── WebsiteApplicationTests.java
+│       └── model/
+│           └── QuestionModelTest.java
 ├── target/                                  # git-ignored
 ├── .gitignore
 ├── mvnw
@@ -59,12 +61,12 @@ Please run all commands below inside the Lab07/ directory.
 ./mvnw spring-boot:run          # macOS / Linux / Codespaces
 .\mvnw.cmd spring-boot:run      # Windows (PowerShell)
 ```
-Open `http://localhost:8080/get-question`. In Codespaces, open the forwarded port 8080 link from the Ports tab and add `/get-question`.
+Open `http://localhost:8080/get-question`. In Codespaces, open the forwarded port 8080 link from the Ports tab and add /get-question.
 
 ### Troubleshooting
-If the build looks stale, run `./mvnw clean install`.
+If the build looks stale, run ./mvnw clean install.
 
-If you see `Permission denied` on `./mvnw`, run:
+If you see Permission denied on ./mvnw` run:
 ```bash
 chmod +x mvnw
 ```

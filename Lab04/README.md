@@ -8,26 +8,24 @@ Practicing the HTTP protocol with Python Flask.
 Lab04/
 ├── README.md
 ├── .gitignore
-├── pytest.ini         # Tells pytest where the source code is
-├── requirements.txt   # flask, httpx, pytest
-├── docs/              # Documentation and media
+├── pytest.ini
+├── requirements.txt 
+├── docs/
 │   └── LabReport.md
-├── src/               # Main source files
+├── src/
 │   ├── client.py
 │   └── server.py
-├── tests/             # pytest tests
+├── tests/
 │   └── test_server.py
-├── .venv/             # git-ignored
-└── .pytest_cache/     # git-ignored
+├── .venv/                        # git-ignored
+└── .pytest_cache/                # git-ignored
 ```
 
 ## Running Program
 
-### Prerequisites
-- Python 3.9 or newer
+Please run all commands below inside the Lab04/ directory.
 
 ### 1. Set up a virtual environment
-
 ```bash
 python -m venv .venv
 ```

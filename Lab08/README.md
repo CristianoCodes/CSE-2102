@@ -1,4 +1,4 @@
-# CSE 2102 – Lab 08: React quiz with scoring
+# CSE 2102 – Lab 08: React Quiz With Scoring
 
 Again I was provided code and tasked with improving it. Since I originally submitted Lab 08, I added and fixed even more. I refactored the scoring functionality into a controller folder, added a score page, and added testing.
 
@@ -12,33 +12,32 @@ Lab08/
 │   └── robots.txt
 ├── src/
 │   ├── components/
-│   │   ├── Quiz.jsx                  # Question list and Done button
-│   │   └── Score.jsx                 # Results page
+│   │   ├── Quiz.jsx
+│   │   └── Score.jsx
 │   ├── controller/
-│   │   ├── quizController.js         # Scoring rules
-│   │   └── quizController.test.js    # Unit tests for scoring
+│   │   ├── quizController.js
+│   │   └── quizController.test.js
 │   ├── model/
-│   │   ├── basic_questions.json      # The 10 quiz questions
-│   │   └── basic_questions.test.js   # Unit tests for the question data
-│   ├── App.jsx                       # Routes: / (quiz) and /score (results)
-│   ├── App.test.jsx                  # Functional tests of the whole app
-│   ├── index.css                     # All styling (UConn colors)
-│   ├── index.jsx                     # App entry point
+│   │   ├── basic_questions.json
+│   │   └── basic_questions.test.js
+│   ├── App.jsx
+│   ├── App.test.jsx
+│   ├── index.css
+│   ├── index.jsx
 │   └── setupTests.js
-├── dist/                             # Production build (git-ignored)
-├── node_modules/                     # Dependencies (git-ignored)
+├── dist/                        # git-ignored
+├── node_modules/                # git-ignored
 ├── .gitignore
 ├── index.html
 ├── package-lock.json
-├── package.json                      # Dependencies and npm scripts
+├── package.json
 ├── README.md
-└── vite.config.mjs                   # Vite and Vitest configuration
+└── vite.config.mjs
 ```
 
 ## Running Program
 
-### Prerequisites
-- Node.js 22.22.2 or newer (24.15+ also works), which includes npm
+Please run all commands below inside the Lab08/ directory.
 
 ### 1. Install dependencies
 ```bash

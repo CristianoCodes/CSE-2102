@@ -6,7 +6,7 @@ A factory that creates SuperStudent and TeachingAssistant objects and makes inde
 
 ```
 Kritik01/
-├── lib/                        # Main source files
+├── lib/
 │   ├── hamcrest-core-1.3.jar
 │   └── junit-4.13.2.jar
 ├── src/
@@ -14,19 +14,18 @@ Kritik01/
 │   ├── Student.java
 │   ├── SuperStudent.java
 │   └── TeachingAssistant.java
-├── test/                       # JUnit test suite
+├── test/
 │   └── FactoryTwinTest.java
-├── bin/                        # Compiled .class files (git-ignored)
+├── bin/                        # git-ignored
 ├── .gitignore
 └── README.md
 ```
 
 ## Running Program
 
-### Prerequisites
-- JDK 11 or newer
+Please run all commands below inside the Kritik01/ directory.
 
-### 1. Compile the main program
+### 1. Compile the program
 ```bash
 javac -d bin src/*.java
 ```

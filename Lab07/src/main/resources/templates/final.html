@@ -1,0 +1,8 @@
+<!DOCTYPE html> 
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:th="http://www.thymeleaf.org"> 
+<head> <title>Final score!</title> </head> 
+<body> 
+   <h1>Your score was: <span th:text="*{count.answeredCorrectly}"></span> out of <span th:text="${totalQuestions}"></span></h1>
+   <a href="/get_question">Want to try again?</a>
+</body> 
+</html>

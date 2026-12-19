@@ -47,5 +47,9 @@ java -cp bin PizzaStore
 Execute the JUnit 4 test suite:
 
 ```bash
+# macOS / Linux / Codespaces
 java -cp "bin:lib/*" org.junit.runner.JUnitCore PizzaFactoryTest
+
+# Windows (PowerShell)
+java -cp "bin;lib/*" org.junit.runner.JUnitCore PizzaFactoryTest
 ```

@@ -42,5 +42,9 @@ java -cp bin CarRunner
 Execute the JUnit 4 test suite:
 
 ```bash
+# macOS / Linux / Codespaces
 java -cp "bin:lib/*" org.junit.runner.JUnitCore HybridVehicleTest
+
+# Windows (PowerShell)
+java -cp "bin;lib/*" org.junit.runner.JUnitCore HybridVehicleTest
 ```

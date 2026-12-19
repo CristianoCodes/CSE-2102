@@ -11,8 +11,7 @@ Lab04/
 ├── pytest.ini         # Tells pytest where the source code is
 ├── requirements.txt   # flask, httpx, pytest
 ├── docs/              # Documentation and media
-│   ├── LabReport.md
-│   └── demo.mp4
+│   └── LabReport.md
 ├── src/               # Main source files
 │   ├── client.py
 │   └── server.py

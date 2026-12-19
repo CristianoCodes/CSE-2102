@@ -8,8 +8,7 @@ Using REST endpoints with a Spring Java system to compute the quality of passwor
 Lab06/
 ├── .mvn/wrapper/
 ├── docs/
-│   ├── LabReport.md
-│   └── demo.mp4
+│   └── LabReport.md
 ├── src/
 │   ├── main/
 │   │   ├── java/com/example/demo/

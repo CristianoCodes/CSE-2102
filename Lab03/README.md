@@ -10,8 +10,7 @@ Lab03/
 ├── pom.xml                       # Maven build configuration
 ├── .gitignore
 ├── docs/                         # Documentation and media
-│   ├── LabReport.md
-│   └── demo.mp4
+│   └── LabReport.md
 ├── src/                          # Main source files
 │   ├── main/java/p/
 │   │   ├── Pizza.java

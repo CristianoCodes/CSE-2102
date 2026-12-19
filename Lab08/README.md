@@ -7,8 +7,7 @@ Again I was provided code and tasked with improving it. Since I originally submi
 ```
 Lab08/
 ├── docs/
-│   ├── LabReport.md                  # Short write-up of what I did
-│   └── demo.mp4                      # Demo of the tests and quiz running
+│   └── LabReport.md
 ├── public/
 │   └── robots.txt
 ├── src/

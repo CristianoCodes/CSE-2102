@@ -13,9 +13,7 @@ Lab07/
 │   └── wrapper/
 │       └── maven-wrapper.properties # Maven Wrapper configuration
 ├── docs/
-│   ├── images/                      # Screenshots of the quiz
-│   ├── LabReport.md                 # Short write-up of what I did
-│   └── demo.mp4                     # Demo of the build and quiz running
+│   └── LabReport.md
 ├── src/
 │   ├── main/
 │   │   ├── java/com/example/demo/

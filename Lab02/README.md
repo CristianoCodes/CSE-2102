@@ -22,8 +22,7 @@ Lab02/
 │   ├── hamcrest-core-1.3.jar
 │   └── junit-4.13.2.jar
 ├── docs/                       # Documentation and media
-│   ├── LabReport.md
-│   └── demo.mp4
+│   └── LabReport.md
 └── bin/                        # Compiled .class files (git-ignored)
 ```
 

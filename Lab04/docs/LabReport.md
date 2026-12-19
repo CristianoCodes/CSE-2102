@@ -1,2 +1,0 @@
-# Brief Description of What I Did
-I think out of all the labs we have done so far, this one has been the hardest for me. But I got it done, and I'm proud of my work, although I wish I could have done better. I am looking into this lab, and I really hope that I can really pick it up so that I can be more confident about my work.

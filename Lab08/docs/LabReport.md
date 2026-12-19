@@ -1,2 +1,0 @@
-# What I Did
-In this lab I used the starter code provided from the class GitHub. I then changed the quiz questions to match some ones I wanted to do, while adding more questions to make the quiz more fun, bringing the total count to 10. After that, I made my Score.jsx page to display the score once the Done button was pressed, and with that, I changed the code so it properly tracked the score. Finally after that, I edited App.css to design the website to match UConn's colors.

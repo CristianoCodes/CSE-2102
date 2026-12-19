@@ -9,8 +9,6 @@ Lab03/
 ├── README.md
 ├── pom.xml
 ├── .gitignore
-├── docs/
-│   └── LabReport.md
 ├── src/
 │   ├── main/java/p/
 │   │   ├── Pizza.java
@@ -26,6 +24,10 @@ Lab03/
 ```
 
 ## Running Program
+
+### Prerequisites
+- JDK 17 or newer
+- Maven
 
 Please run all commands below inside the Lab03/ directory.
 

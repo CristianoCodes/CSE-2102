@@ -6,8 +6,6 @@ Again I was provided code and tasked with improving it. Since I originally submi
 
 ```
 Lab08/
-├── docs/
-│   └── LabReport.md
 ├── public/
 │   └── robots.txt
 ├── src/
@@ -36,6 +34,9 @@ Lab08/
 ```
 
 ## Running Program
+
+### Prerequisites
+- Node.js 20.19+ or 22.12+ (includes npm)
 
 Please run all commands below inside the Lab08/ directory.
 

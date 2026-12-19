@@ -23,6 +23,9 @@ Kritik01/
 
 ## Running Program
 
+### Prerequisites
+- JDK 11 or newer
+
 Please run all commands below inside the Kritik01/ directory.
 
 ### 1. Compile the program

@@ -7,8 +7,6 @@ Using REST endpoints with a Spring Java system to compute the quality of passwor
 ```
 Lab06/
 ├── .mvn/wrapper/
-├── docs/
-│   └── LabReport.md
 ├── src/
 │   ├── main/
 │   │   ├── java/com/example/demo/
@@ -28,6 +26,9 @@ Lab06/
 ```
 
 ## Running Program
+
+### Prerequisites
+- JDK 25 (Maven is included via `mvnw`)
 
 Please run all commands below inside the Lab06/ directory.
 

@@ -6,8 +6,6 @@ Showing how REST works in conjunction with a publish-subscribe pattern using Pyt
 
 ```
 Lab05/
-├── docs/
-│   └── LabReport.md
 ├── src/
 │   ├── __pycache__/              # git-ignored
 │   └── app.py
@@ -22,6 +20,9 @@ Lab05/
 ```
 
 ## Running Program
+
+### Prerequisites
+- Python 3.9 or newer
 
 Please run all commands below inside the Lab05/ directory.
 

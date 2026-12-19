@@ -21,12 +21,13 @@ Lab02/
 ├── lib/
 │   ├── hamcrest-core-1.3.jar
 │   └── junit-4.13.2.jar
-├── docs/
-│   └── LabReport.md
 └── bin/                        # git-ignored
 ```
 
 ## Running Program
+
+### Prerequisites
+- JDK 11 or newer
 
 Please run all commands below inside the Lab02/ directory.
 

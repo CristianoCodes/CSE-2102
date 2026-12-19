@@ -10,8 +10,6 @@ Lab04/
 ├── .gitignore
 ├── pytest.ini
 ├── requirements.txt 
-├── docs/
-│   └── LabReport.md
 ├── src/
 │   ├── client.py
 │   └── server.py
@@ -22,6 +20,9 @@ Lab04/
 ```
 
 ## Running Program
+
+### Prerequisites
+- Python 3.9 or newer
 
 Please run all commands below inside the Lab04/ directory.
 

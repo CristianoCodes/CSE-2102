@@ -11,8 +11,6 @@ Lab07/
 ├── .mvn/
 │   └── wrapper/
 │       └── maven-wrapper.properties # Maven Wrapper configuration
-├── docs/
-│   └── LabReport.md
 ├── src/
 │   ├── main/
 │   │   ├── java/com/example/demo/
@@ -44,6 +42,9 @@ Lab07/
 ```
 
 ## Running Program
+
+### Prerequisites
+- JDK 17 or newer (Maven is included via `mvnw`)
 
 Please run all commands below inside the Lab07/ directory.
 

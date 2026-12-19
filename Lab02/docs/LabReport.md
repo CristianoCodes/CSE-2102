@@ -12,4 +12,4 @@
 6. Just like in the first lab, I didn't use AI. Although the AI Google search results were unavoidable and unable to be turned off, I tried to only use things like YouTube videos and Stack Overflow. When I was figuring out how to implement my methods to have separate outputs for an empty input and an input that wasn't an option, I was struggling super hard. With some Google searches, I was able to figure out how to implement these features while still following the Liskov principle.
 
 # Final Project Return
-Like Lab01, this lab was simple, and I did a super well job the first time, so there wasn't much to be changed. I just added a .gitignore, fixed up the README.md file, and sorted all the files better.
+Like Lab01, this lab was simple, and I did a super well job the first time, so there wasn't much to be changed. I did remove the InvalidPizza file that was mentioned in my original lab report, though. I just added a .gitignore, fixed up the README.md file, and sorted all the files better.

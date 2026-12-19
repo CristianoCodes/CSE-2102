@@ -63,7 +63,7 @@ curl.exe -G -X POST -H "Content-Type: application/json" --data-urlencode "passwo
 ```
 
 ### Troubleshooting
-If you see Permission denied on ./mvnw, run:
+If you see `Permission denied` on `./mvnw`, run:
 ```bash
 chmod +x mvnw
 ```

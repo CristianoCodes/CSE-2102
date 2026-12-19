@@ -21,7 +21,8 @@ Lab03/
 │   └── test/java/p/
 │       └── PizzaFactoryTest.java
 ├── docs/
-│   └── LabReport.md
+│   ├── LabReport.md
+│   └── ARCHITECTURE.md
 └── target/                        # git-ignored
 ```
 

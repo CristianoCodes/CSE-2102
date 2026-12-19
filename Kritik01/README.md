@@ -17,7 +17,8 @@ Kritik01/
 ├── test/
 │   └── FactoryTwinTest.java
 ├── docs/
-│   └── KritikReport.md
+│   ├── KritikReport.md
+│   └── ARCHITECTURE.md
 ├── bin/                        # git-ignored
 ├── .gitignore
 └── README.md

@@ -16,7 +16,8 @@ Lab04/
 ├── tests/
 │   └── test_server.py
 ├── docs/
-│   └── LabReport.md
+│   ├── LabReport.md
+│   └── ARCHITECTURE.md
 ├── .venv/                        # git-ignored
 └── .pytest_cache/                # git-ignored
 ```

@@ -36,7 +36,8 @@ Lab07/
 │       └── model/
 │           └── QuestionModelTest.java
 ├── docs/
-│   └── LabReport.md
+│   ├── LabReport.md
+│   └── ARCHITECTURE.md
 ├── target/                                  # git-ignored
 ├── .gitignore
 ├── mvnw

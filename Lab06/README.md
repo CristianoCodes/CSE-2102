@@ -17,7 +17,8 @@ Lab06/
 │   └── test/java/com/example/demo/
 │       └── DemoApplicationTests.java
 ├── docs/
-│   └── LabReport.md
+│   ├── LabReport.md
+│   └── ARCHITECTURE.md
 ├── target/                                  # git-ignored
 ├── .gitattributes
 ├── .gitignore

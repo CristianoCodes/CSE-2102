@@ -6,11 +6,9 @@ import org.springframework.web.bind.annotation.ModelAttribute;
 import org.springframework.web.bind.annotation.GetMapping; 
 import org.springframework.web.bind.annotation.PostMapping;
 
-import com.example.demo.model.Greeting;
 import com.example.demo.model.MyString;
 import com.example.demo.model.GetQuestion;
 import com.example.demo.model.Count;
-import com.example.demo.model.MyString;
 import org.springframework.web.bind.annotation.SessionAttributes;
 import org.springframework.web.bind.annotation.RequestParam;
 import com.example.demo.model.questions.*;
@@ -24,23 +22,6 @@ public class HomeController {
 	public String home() { 
 		return "home";  // for home.html 
 	} 
-
-	@GetMapping("/greeting")
-		public String greetingForm(Model model) {
-			Count count = new Count();
-			count.count = count.count + 1;
-			model.addAttribute("greeting", new Greeting());
-			model.addAttribute("count", new Count());
-			
-			return "greeting";
-	}
-
-	@PostMapping("/greeting")
-	public String greetingSubmit(@ModelAttribute Greeting greeting, @ModelAttribute Count count, Model model) {
-		model.addAttribute("greeting", greeting);
-		model.addAttribute("count", count);
-		return "result";
-  	}
 
 	@GetMapping({"/get_question", "/get-question"})
 	public String questionForm(Model model) {

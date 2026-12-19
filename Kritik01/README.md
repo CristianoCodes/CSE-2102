@@ -5,7 +5,7 @@ I created a factory called FactoryTwin that makes instances of two classes: Supe
 ## Project Structure
 
 ```
-Lab-Digital-Twins/
+Kritik01/
 ├── lib/                        # Main source files
 │   ├── hamcrest-core-1.3.jar
 │   └── junit-4.13.2.jar

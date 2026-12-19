@@ -1,4 +1,4 @@
-﻿# CSE 2102 – Lab 07: Thymeleaf Quiz
+# CSE 2102 – Lab 07: Thymeleaf Quiz
 
 Completing the quiz I was provided. I made the website look better and added a second page and a retry button along with a score counter. I also made it so that each time you answer a question, it instantly tells you if you were right or wrong.
 

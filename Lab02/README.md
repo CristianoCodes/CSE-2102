@@ -28,7 +28,7 @@ Lab02/
 
 ## Running Program
 
-Please run all commands below inside the Lab01/ directory.
+Please run all commands below inside the Lab02/ directory.
 
 ### 1. Compile
 ```bash

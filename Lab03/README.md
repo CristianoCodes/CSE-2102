@@ -28,6 +28,10 @@ Lab03/
 
 ## Running Program
 
+### Prerequisites
+- JDK 17 or newer (check with `java -version`)
+- Apache Maven 3.9 or newer (check with `mvn -version`)
+
 Please run all commands below inside the Lab03/ directory.
 
 ### 1. Compile
@@ -39,7 +43,7 @@ mvn clean compile
 ### 2. Run the Program
 
 ```bash
-mvn exec:java -Dexec.mainClass="p.PizzaStore"
+mvn exec:java
 ```
 
 ### 3. Run Unit Tests

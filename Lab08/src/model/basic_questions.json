@@ -1,0 +1,81 @@
+[{
+    "id":1,
+    "question": "What species is the official mascot of the University of Connecticut?",
+    "answers": [{ "answer-id":"1", "answer":"Siberian Husky", "isCorrect":true }, 
+                { "answer-id":"2", "answer": "Shiba Inu", "isCorrect":false }, 
+                { "answer-id":"3", "answer": "Lion", "isCorrect":false },
+                { "answer-id":"4", "answer": "Bald Eagle", "isCorrect":false }  ]
+  },
+  {
+    "id":2,
+    "question": "In which Connecticut town is UConn's main campus located?",
+    "answers": [{ "answer-id":"5", "answer":"New Haven", "isCorrect":false }, 
+                { "answer-id":"6", "answer": "Hartford", "isCorrect":false }, 
+                { "answer-id":"7", "answer": "Storrs", "isCorrect":true },
+                { "answer-id":"8", "answer": "Stamford", "isCorrect":false }  ]
+  },
+  {
+    "id":3,
+    "question": "In what year was the University of Connecticut founded?",
+    "answers": [{ "answer-id":"9", "answer":"1920", "isCorrect":false }, 
+                { "answer-id":"10", "answer": "1881", "isCorrect":true }, 
+                { "answer-id":"11", "answer": "1955", "isCorrect":false },
+                { "answer-id":"12", "answer": "1845", "isCorrect":false }  ]
+  },
+  {
+    "id":4,
+    "question": "What are the official primary school colors of UConn?",
+    "answers": [{ "answer-id":"13", "answer":"Crimson and cream", "isCorrect":false }, 
+                { "answer-id":"14", "answer": "Orange and blue", "isCorrect":false }, 
+                { "answer-id":"15", "answer": "Purple and gold", "isCorrect":false },
+                { "answer-id":"16", "answer": "Blue and white", "isCorrect":true }  ]
+  },
+  {
+    "id":5,
+    "question": "Which sport is primarily played inside UConn's Harry A. Gampel Pavilion?",
+    "answers": [{ "answer-id":"17", "answer":"Basketball", "isCorrect":true }, 
+                { "answer-id":"18", "answer": "Ice hockey", "isCorrect":false }, 
+                { "answer-id":"19", "answer": "Baseball", "isCorrect":false },
+                { "answer-id":"20", "answer": "Soccer", "isCorrect":false }  ]
+  },
+  {
+    "id":6,
+    "question": "What popular on-campus sweet treat is produced by students and staff using milk from UConn's own dairy herd?",
+    "answers": [{ "answer-id":"21", "answer":"Fudge brownies", "isCorrect":false }, 
+                { "answer-id":"22", "answer": "Ice cream", "isCorrect":true }, 
+                { "answer-id":"23", "answer": "Milkshakes", "isCorrect":false },
+                { "answer-id":"24", "answer": "Cupcakes", "isCorrect":false }  ]
+  },
+  {
+    "id":7,
+    "question": "Who is the long-time head coach of the UConn women's basketball team?",
+    "answers": [{ "answer-id":"25", "answer":"Pat Summitt", "isCorrect":false }, 
+                { "answer-id":"26", "answer": "Mike Krzyzewski", "isCorrect":false }, 
+                { "answer-id":"27", "answer": "Geno Auriemma", "isCorrect":true },
+                { "answer-id":"28", "answer": "Jim Calhoun", "isCorrect":false }  ]
+  },
+  {
+    "id":8,
+    "question": "Where do the UConn Huskies football team play their home games?",
+    "answers": [{ "answer-id":"29", "answer":"Fenway Park", "isCorrect":false }, 
+                { "answer-id":"30", "answer": "Pratt & Whitney Stadium", "isCorrect":true }, 
+                { "answer-id":"31", "answer": "Gillette Stadium", "isCorrect":false },
+                { "answer-id":"32", "answer": "Yankee Stadium", "isCorrect":false }  ]
+  },
+  {
+    "id":9,
+    "question": "What was the original name of the institution when it was founded in 1881?",
+    "answers": [{ "answer-id":"33", "answer":"Connecticut State University", "isCorrect":false }, 
+                { "answer-id":"34", "answer": "New England College of Technology", "isCorrect":false }, 
+                { "answer-id":"35", "answer": "UConn", "isCorrect":false },
+                { "answer-id":"36", "answer": "Storrs Agricultural School", "isCorrect":true }  ]
+  },
+  {
+    "id":10,
+    "question": "What is the name of the independent, student-run daily newspaper at UConn?",
+    "answers": [{ "answer-id":"37", "answer":"The Husky Herald", "isCorrect":false }, 
+                { "answer-id":"38", "answer": "The Daily Campus", "isCorrect":true }, 
+                { "answer-id":"39", "answer": "The Storrs Times", "isCorrect":false },
+                { "answer-id":"40", "answer": "The Connecticut Chronicle", "isCorrect":false }  ]
+  }
+]

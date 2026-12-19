@@ -1,0 +1,20 @@
+body {
+  margin: 0;
+  padding: 20px;
+  background-color: #000E2F;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.page {
+  padding: 10px;
+  background-color: #A4C8E1;
+  color: #000E2F;
+}
+
+button {
+  background-color: #A4C8E1;
+  color: #000E2F;
+  font-family: inherit;
+}

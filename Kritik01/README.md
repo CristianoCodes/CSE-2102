@@ -1,6 +1,6 @@
 # CSE 2102 – Kritik 01: Digital Twins
 
-I created a factory called FactoryTwin that makes instances of two classes: SuperStudent and TeachingAssistant. It has an interface called Student. I also added tests.
+A factory that creates SuperStudent and TeachingAssistant objects and makes independent copies of them, using the Factory and Prototype patterns.
 
 ## Project Structure
 

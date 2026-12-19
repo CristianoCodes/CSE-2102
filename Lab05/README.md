@@ -57,7 +57,7 @@ python src/app.py
 The server runs at `http://127.0.0.1:5000`. Leave this terminal open.
 
 ### 4. Try the API
-In a second terminal (macOS / Linux / Codespaces):
+Open a second terminal in the project root, activate the virtual environment and install dependencies again (steps 1 and 2), then run:
 
 ```bash
 # Add subscribers

@@ -1,6 +1,6 @@
 public class FactoryTwin {
     public Student createStudent(String studentType) {
-        if (studentType == null || studentType.isEmpty()) {
+        if (studentType == null || studentType.isBlank()) {
             throw new IllegalArgumentException("Student type cannot be null or blank.");
         }
 

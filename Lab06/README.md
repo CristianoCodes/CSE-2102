@@ -4,11 +4,12 @@ Using REST endpoints with a Spring Java system to compute the quality of passwor
 
 ## Project Structure
 
+```
 Lab06/
 ├── .mvn/wrapper/
 ├── docs/
 │   ├── LabReport.md
-│   └── demo.mp4              # was Lab6.mp4, 14 MB
+│   └── demo.mp4
 ├── src/
 │   ├── main/
 │   │   ├── java/com/example/demo/
@@ -25,6 +26,7 @@ Lab06/
 ├── mvnw.cmd
 ├── pom.xml
 └── README.md
+```
 
 ## Running Program
 
@@ -59,4 +61,14 @@ On Windows PowerShell, use `curl.exe` with double quotes:
 ```powershell
 curl.exe -G -X POST -H "Content-Type: application/json" --data-urlencode "email=alan@ias.edu" http://localhost:8081/email-address-valid
 curl.exe -G -X POST -H "Content-Type: application/json" --data-urlencode "password=BestPasswordEver123!" http://localhost:8081/password-quality
+```
+
+### Troubleshooting
+If you see `Permission denied` on `./mvnw`, run:
+```bash
+chmod +x mvnw
+```
+or run it without the executable bit:
+```bash
+sh mvnw test
 ```

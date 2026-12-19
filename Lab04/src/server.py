@@ -45,6 +45,7 @@ def greeting():
   name = data.get('name')
   if not name:
     return jsonify({'error': 'Please send JSON like {"name": "Alice"}'}), 400
+  return jsonify({'message': f'Hello {name}'})
 
 # Windows> curl.exe -X POST -H "Content-Type: application/json" -d "{\"name\":\"Alice\",\"address\":\"Wonderland\"}" http://localhost:5001/submit
 @app.route('/submit', methods=['POST'])
@@ -54,6 +55,8 @@ def submit():
   address = data.get('address')
   if not name or not address:
     return jsonify({'error': 'Please send JSON with a name and an address'}), 400
+  print(f"You entered: Name={name}, Address={address}")
+  return jsonify({'message': f'You sent name: {name} and address: {address}'})
 
 @app.route('/factors', methods=['GET'])
 def get_factors():

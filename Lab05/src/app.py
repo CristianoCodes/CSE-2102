@@ -16,6 +16,9 @@ def addSubscriber():
   URI = data.get('URI')
   if not name or not URI:
     return jsonify({'error': 'Both name and URI are required'}), 400
+  subscribers[name] = URI
+  print(f"You entered: Name={name}, Address={URI}")
+  return jsonify({'message': f'You sent name: {name} and address: {URI}'})
 
 # curl http://localhost:5000/list-subscribers
 @app.route('/list-subscribers', methods=['GET'])
@@ -40,9 +43,13 @@ def deleteSubscriber():
 def updateAndNotifyAllSubscribers():
   global subject
   data = request.get_json(silent=True) or {}
-  subject = data.get('subject-update')
-  if not subject:
+  if not data.get('subject-update'):
     return jsonify({'error': 'Please send a subject-update'}), 400
+  subject = data.get('subject-update')
+  print(f"You updated the subject to: {subject}")
+  for key in subscribers.keys():
+    print(f"Notifying {key} at {subscribers[key]} of the new subject: {subject}")
+  return jsonify({'message': f'You updated subject to: {subject} '})
 
 if __name__ == '__main__':
   app.run(host='127.0.0.1', port=5000, debug=True)

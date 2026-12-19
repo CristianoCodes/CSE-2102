@@ -4,6 +4,7 @@ Showing how REST works in conjunction with a publish-subscribe pattern using Pyt
 
 ## Project Structure
 
+```
 Lab05/
 ├── docs/
 │   ├── LabReport.md
@@ -15,6 +16,7 @@ Lab05/
 ├── .gitignore
 ├── requirements.txt          # flask
 └── README.md
+```
 
 ## Running Program
 

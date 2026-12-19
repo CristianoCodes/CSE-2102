@@ -4,6 +4,7 @@ I created a factory called FactoryTwin that makes instances of two classes: Supe
 
 ## Project Structure
 
+```
 Lab-Digital-Twins/
 ├── lib/                        # Main source files
 │   ├── hamcrest-core-1.3.jar
@@ -18,6 +19,7 @@ Lab-Digital-Twins/
 ├── bin/                        # Compiled .class files (git-ignored)
 ├── .gitignore
 └── README.md
+```
 
 ## Running Program
 

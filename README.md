@@ -1,5 +1,9 @@
 # CSE-2102 Overview
+I have compiled all of my lab and Kritik assignments from my CSE 2102 Introduction to Software Engineering course at UConn into one repository. I did this to show the work I have completed throughout the course and highlight the different concepts, tools, and skills I have learned along the way.
 
+For each project, I kept my original reports to show my learning process and how my understanding developed over time. I also added a new section to each report reflecting on the code cleanup process and the improvements I made while organizing and preparing each project for this repository.
+
+# Lab and Kritik Projects
 For each project, please run all commands below inside the correct directory.
 
 ## Kritik 01: Digital Twins

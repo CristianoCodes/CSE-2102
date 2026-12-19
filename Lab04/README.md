@@ -8,12 +8,16 @@ Practicing the HTTP protocol with Python Flask.
 Lab04/
 ├── README.md
 ├── .gitignore
+├── pytest.ini         # Tells pytest where the source code is
+├── requirements.txt   # flask, httpx, pytest
 ├── docs/              # Documentation and media
 │   ├── LabReport.md
 │   └── demo.mp4
 ├── src/               # Main source files
 │   ├── client.py
 │   └── server.py
+├── tests/             # pytest tests
+│   └── test_server.py
 ├── .venv/             # git-ignored
 └── .pytest_cache/     # git-ignored
 ```

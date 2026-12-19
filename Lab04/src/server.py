@@ -1,7 +1,5 @@
 from flask import Flask, request, jsonify
 
-
-# Define the Flask app
 app = Flask(__name__)
 
 def trial_division(n: int) -> list[int]:
@@ -25,7 +23,7 @@ def trial_division(n: int) -> list[int]:
       n //= p
     p += 2
 
-    # Any remaining value greater than 1 is prime
+  # Any remaining value greater than 1 is prime
   if n > 1:
     factors.append(n)
 
@@ -36,28 +34,26 @@ def trial_division(n: int) -> list[int]:
   # Composite numbers include 1, as shown in the lab example
   return [1] + factors
 
-def home():
-  return "Hello from Flask!"
-
 @app.route('/', methods=['GET'])
 def root():
-  print(f"Hello at the root")
+  print("Hello at the root")
   return jsonify({'main endpoint':'Ack'})
 
 @app.route('/greeting', methods=['GET'])
 def greeting():
-  data = request.json
+  data = request.get_json(silent=True) or {}
   name = data.get('name')
-  return jsonify({'message': f'Hello {name}'})
+  if not name:
+    return jsonify({'error': 'Please send JSON like {"name": "Alice"}'}), 400
 
-# Windows> curl.exe -X POST -H "Content-Type: application/json" -d "{\"name\":\"Alice\",\"address\":\"Wonderland\"}" http://localhost:5000/submit
+# Windows> curl.exe -X POST -H "Content-Type: application/json" -d "{\"name\":\"Alice\",\"address\":\"Wonderland\"}" http://localhost:5001/submit
 @app.route('/submit', methods=['POST'])
 def submit():
-  data = request.json
+  data = request.get_json(silent=True) or {}
   name = data.get('name')
   address = data.get('address')
-  print(f"You entered: Name={name}, Address={address}")
-  return jsonify({'message': f'You sent name: {name} and address: {address}'})
+  if not name or not address:
+    return jsonify({'error': 'Please send JSON with a name and an address'}), 400
 
 @app.route('/factors', methods=['GET'])
 def get_factors():
@@ -76,4 +72,4 @@ def get_factors():
   return jsonify(trial_division(inINT))
 
 if __name__ == '__main__':
-  app.run(host='0.0.0.0', port=5001, debug=True)
+  app.run(host='127.0.0.1', port=5001, debug=True)

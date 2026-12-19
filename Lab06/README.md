@@ -16,6 +16,8 @@ Lab06/
 │   │   └── resources/application.properties
 │   └── test/java/com/example/demo/
 │       └── DemoApplicationTests.java
+├── docs/
+│   └── LabReport.md
 ├── target/                                  # git-ignored
 ├── .gitattributes
 ├── .gitignore

@@ -1,0 +1,2 @@
+# Final Project Return
+Kritik assignments did not require reports, so I did not write one for this assignment, but when coming back, I did the exact same things I did for Lab01, sorting the code, adding a .gitignore, and making the README.md look better.

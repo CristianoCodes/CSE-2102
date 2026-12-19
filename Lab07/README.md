@@ -35,6 +35,8 @@ Lab07/
 │       ├── WebsiteApplicationTests.java
 │       └── model/
 │           └── QuestionModelTest.java
+├── docs/
+│   └── LabReport.md
 ├── target/                                  # git-ignored
 ├── .gitignore
 ├── mvnw

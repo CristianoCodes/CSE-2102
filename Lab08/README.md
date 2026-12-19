@@ -23,6 +23,8 @@ Lab08/
 │   ├── index.css
 │   ├── index.jsx
 │   └── setupTests.js
+├── docs/
+│   └── LabReport.md
 ├── dist/                        # git-ignored
 ├── node_modules/                # git-ignored
 ├── .gitignore

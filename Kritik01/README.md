@@ -16,6 +16,8 @@ Kritik01/
 │   └── TeachingAssistant.java
 ├── test/
 │   └── FactoryTwinTest.java
+├── docs/
+│   └── KritikReport.md
 ├── bin/                        # git-ignored
 ├── .gitignore
 └── README.md

@@ -11,6 +11,8 @@ Lab05/
 │   └── app.py
 ├── tests/
 │   └── test_app.py
+├── docs/
+│   └── LabReport.md
 ├── .venv/                        # git-ignored
 ├── .pytest_cache/                # git-ignored
 ├── .gitignore
